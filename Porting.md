@@ -12,35 +12,35 @@ As a smaller detail, orientation switching is a major design goal in the QML app
 
 The Windows Phone version introduces the use of panorama-based navigation instead of using a tab bar. The main views in the QML application (accessible through push buttons in the Qt Quick Toolbar) are now panorama views which the user can access by swiping left or right. 
 
-![Main screens and navigation](https://raw.github.com/nokia-developer/diner-wp/master/doc/porting/comparison_restaurant_main.3.png)
+![Main screens and navigation](https://raw.github.com/Microsoft/diner-wp/master/doc/porting/comparison_restaurant_main.3.png)
 
 *Image 1. Comparing the main screens and navigation*
 
 The categories of the restaurant menu are shown in a pivot control. This also provides an enhancement compared to the QML version: users can switch between categories by swiping left or right whereas in the QML version users must return to the À la carte view if they want to view a different category.
 
-![A la carte views](https://github.com/nokia-developer/diner-wp/raw/master/doc/porting/comparison_restaurant_alacarte.4.png)
+![A la carte views](https://github.com/Microsoft/diner-wp/raw/master/doc/porting/comparison_restaurant_alacarte.4.png)
 
 *Image 2. Comparing the à la carte views*
 
-![Menu list views](https://github.com/nokia-developer/diner-wp/raw/master/doc/porting/comparison_restaurant_menulist.2.png)
+![Menu list views](https://github.com/Microsoft/diner-wp/raw/master/doc/porting/comparison_restaurant_menulist.2.png)
 
 *Image 3. Comparing the menu list views*
 
 Another deviation from the QML version of the application is the handling of reservations. In the QML version, the reservation creation is started from the 'Information' view and this is where the created reservations are also shown (with a button to cancel the reservation). The Windows Phone version uses a panorama instead of a tab bar, and as guidelines state that the panorama views should not include user input elements, a different approach was needed for Windows Phone. Created reservations are shown using a listbox in a panorama view and the user is able to cancel reservations by long-tapping the reservation in the listbox. 
 
-![Making reservations](https://github.com/nokia-developer/diner-wp/raw/master/doc/porting/comparison_restaurant_make_reservation.3.png)
+![Making reservations](https://github.com/Microsoft/diner-wp/raw/master/doc/porting/comparison_restaurant_make_reservation.3.png)
 
 *Image 4. Comparing making reservations*
 
 In both applications, a dedicated view for entering the details of the new reservation is launched through the button. The actual views are quite similar subtask views with basic input elements and Done and Cancel buttons at the bottom of the view.
 
-![Reservation view](https://github.com/nokia-developer/diner-wp/raw/master/doc/porting/comparison_restaurant_reservation.2.png)
+![Reservation view](https://github.com/Microsoft/diner-wp/raw/master/doc/porting/comparison_restaurant_reservation.2.png)
 
 *Image 5. New reservation view*
 
 The QML version of the application features an embedded map within its own tabbed view, whereas in Windows Phone 7 a button is required for navigating to a full screen map view in order to utilise the map component provided by the platform. Both versions use a fullscreen map view in order to maximally utilise the screen real estate.
 
-![Location views](https://github.com/nokia-developer/diner-wp/raw/master/doc/porting/comparison_restaurant_location.2.png)
+![Location views](https://github.com/Microsoft/diner-wp/raw/master/doc/porting/comparison_restaurant_location.2.png)
 
 *Image 6. Comparing the location views*
 
