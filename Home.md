@@ -1,14 +1,14 @@
 ## Background
 
-![Combined screenshots](https://github.com/nokia-developer/diner-wp/raw/master/doc/screenshots/combined-screenshots.jpg)
+![Combined screenshots](https://github.com/Microsoft/diner-wp/raw/master/doc/screenshots/combined-screenshots.jpg)
 
-Diner Silverlight is a Windows Phone port of [Diner implemented with QML](https://github.com/nokia-developer/diner-qt). See the porting notes [here](https://github.com/nokia-developer/diner-wp/wiki/Porting).
+Diner Silverlight is a Windows Phone port of [Diner implemented with QML](https://github.com/nokia-developer/diner-qt). See the porting notes [here](https://github.com/Microsoft/diner-wp/wiki/Porting).
 
 ## Design approach
 
 The Diner application utilises panorama control. Because of this, the application is locked to portrait mode most of the time, apart from the food menu and the reservation form. Even though Diner follows the Metro guidelines in design, the look and feel can easily be tailored to adapt the brand of a specific restaurant by changing the logo, the background of the panorama, and of course the textual information.
 
-![Design](https://github.com/nokia-developer/diner-wp/raw/master/doc/WP7_restaurant_app.png)
+![Design](https://github.com/Microsoft/diner-wp/raw/master/doc/WP7_restaurant_app.png)
 
 ### Deviations from original design
 
